@@ -7,6 +7,7 @@
 This contains everything you need to run your app locally.
 
 View your app in AI Studio: https://ai.studio/apps/95a3fc54-01a4-4c0f-82fd-ec322c567c0d
+View the app in https://g0mesp1res.dynip.sapo.pt/mqttattovim/
 
 ## Run Locally
 
