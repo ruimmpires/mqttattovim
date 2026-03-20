@@ -1,0 +1,5 @@
+{
+  "name": "MQTTatTovim Dashboard",
+  "description": "Real-time MQTT dashboard for home monitoring including water temperature, air temperature, and humidity tracking.",
+  "requestFramePermissions": []
+}
